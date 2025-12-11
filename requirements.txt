@@ -1,0 +1,39 @@
+# LIDet-Net Requirements
+# Low-light Illumination and Defect Detection Network
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+Pillow>=9.0.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+tqdm>=4.62.0
+pyyaml>=6.0
+
+# For Retinex-WeldNet (Enhancement module)
+basicsr>=1.4.2
+einops>=0.6.0
+timm>=0.9.0
+
+# For RE-YOLO (Detection module)
+ultralytics>=8.0.0
+
+# Metrics and evaluation
+scikit-learn>=1.0.0
+pandas>=1.3.0
+seaborn>=0.11.0
+
+# Logging and visualization
+tensorboard>=2.10.0
+wandb>=0.13.0
+
+# Optional: for faster data loading
+lmdb>=1.3.0
+pyarrow>=10.0.0
+
+# Development tools (optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0

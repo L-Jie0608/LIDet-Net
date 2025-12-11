@@ -1,0 +1,19 @@
+# LL-WELD Dataset Configuration
+# Low-Light Weld Defect Dataset for LIDet-Net
+
+# Dataset path (modify according to your setup)
+path: data/LL-WELD
+
+train: train/images
+val: val/images
+test: test/images
+
+# Number of classes
+nc: 4
+
+# Class names
+names:
+  0: porosity
+  1: burn-through
+  2: spatter
+  3: slag
